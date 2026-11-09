@@ -20,7 +20,6 @@ Designing, deploying and operating real infrastructure on AWS
 - **[dockerized-api-cicd](https://github.com/rulssss/dockerized-api-cicd)** → AWS architecture with ECS Fargate behind an ALB, separate staging/production environments, CloudWatch monitoring & alarms, IAM least privilege, tested rollback and incident simulations
 - **[aws-dockerized-api](https://github.com/rulssss/aws-dockerized-api)** → Containerized API deployed on AWS with ECR + ECS + ALB + DynamoDB
 - **[AWS_labs](https://github.com/rulssss/AWS_labs)** → Hands-on AWS labs: EC2, Auto Scaling, ALB, RDS/Aurora, secure S3
-- **[devops-intern-labs](https://github.com/rulssss/devops-intern-labs)** → Linux, Bash, Python & Docker fundamentals for cloud operations
 
 ---
 
