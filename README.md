@@ -53,6 +53,19 @@ Designing, deploying and operating real infrastructure on AWS
 
 ---
 
+### 🤖 AI Tools
+
+<p align="left">
+<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" height="40" width="40" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="40" width="40" />
+</p>
+
+- **Gemini** → learning and research: understanding AWS concepts, reading documentation and improving my technical English
+- **Claude** → coding assistant: debugging, code review and writing scripts and Terraform
+- I use AI as a tool, not a replacement: I review and understand every line before it ships
+
+---
+
 ### Currently Learning
 - Terraform (Infrastructure as Code)
 - Technical English
