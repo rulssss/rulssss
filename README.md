@@ -57,12 +57,13 @@ Designing, deploying and operating real infrastructure on AWS
 
 <p align="left">
 <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" height="40" width="40" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="40" width="40" />
+<img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="40" width="40" />&nbsp;&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" height="40" width="40" />
 </p>
 
-- **Gemini** → learning and research: understanding AWS concepts, reading documentation and improving my technical English
+- **Gemini** → learning and research: understanding AWS concepts, reading documentation
 - **Claude** → coding assistant: debugging, code review and writing scripts and Terraform
-- I use AI as a tool, not a replacement: I review and understand every line before it ships
+- **ChatGPT** → improving my technical English through daily conversation practice
 
 ---
 
