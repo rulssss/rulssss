@@ -17,8 +17,7 @@ Designing, deploying and operating real infrastructure on AWS
 
 ### Featured Projects
 
-- **[dockerized-api-cicd](https://github.com/rulssss/dockerized-api-cicd)** → AWS architecture with ECS Fargate behind an ALB, separate staging/production environments, CloudWatch monitoring & alarms, IAM least privilege, tested rollback and incident simulations
-- **[aws-dockerized-api](https://github.com/rulssss/aws-dockerized-api)** → Containerized API deployed on AWS with ECR + ECS + ALB + DynamoDB
+- **[aws-dockerized-api](https://github.com/rulssss/aws-dockerized-api)** → Containerized Node.js API on ECS Fargate, fully built with Terraform: isolated dev/prod environments, private subnets with NAT and VPC endpoints, CI/CD with GitHub Actions and manual approval for production, CloudWatch alarms with SNS alerts, IAM least privilege and incident simulations
 - **[AWS_labs](https://github.com/rulssss/AWS_labs)** → Hands-on AWS labs: EC2, Auto Scaling, ALB, RDS/Aurora, secure S3
 
 ---
